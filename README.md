@@ -12,8 +12,8 @@
 
 <p align="center">
   <a href="https://pypi.org/project/atlas-risk-guard/"><img src="https://img.shields.io/pypi/v/atlas-risk-guard?style=flat-square&amp;color=6ce0c2&amp;label=PyPI%20atlas-risk-guard" alt="PyPI" /></a>
-  <a href="https://cezzv0816-max.github.io/atlas-risk-cockpit/demo/"><img src="https://img.shields.io/badge/Live%20Demo-V5.2%20Console-ebd197?style=flat-square" alt="Live Demo" /></a>
-  <a href="https://cezzv0816-max.github.io/atlas-risk-cockpit/verify/"><img src="https://img.shields.io/badge/90--Day%20Ledger-SHA--256%20Verified-7ec2b1?style=flat-square" alt="Audit Ledger" /></a>
+  <a href="https://atlasrisk.top/demo/"><img src="https://img.shields.io/badge/Live%20Demo-V5.2%20Console-ebd197?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://atlasrisk.top/verify/"><img src="https://img.shields.io/badge/90--Day%20Ledger-SHA--256%20Verified-7ec2b1?style=flat-square" alt="Audit Ledger" /></a>
   <a href="https://deepwiki.com/cezzv0816-max/atlas-risk-cockpit"><img src="https://img.shields.io/badge/DeepWiki-Architecture%20Q%26A-4c9aff?style=flat-square" alt="DeepWiki" /></a>
 </p>
 
@@ -51,7 +51,7 @@ Core engineering principles:
 
 ### Links &amp; Verification
 
-- **Interactive Browser Demo (Zero Login)**: https://cezzv0816-max.github.io/atlas-risk-cockpit/demo/
-- **Public 90-Day Forward Audit Ledger**: https://cezzv0816-max.github.io/atlas-risk-cockpit/verify/
+- **Interactive Browser Demo (Zero Login)**: https://atlasrisk.top/demo/
+- **Public 90-Day Forward Audit Ledger**: https://atlasrisk.top/verify/
 - **PyPI Package**: https://pypi.org/project/atlas-risk-guard/
-- **Project Website**: https://cezzv0816-max.github.io/atlas-risk-cockpit/
+- **Project Website**: https://atlasrisk.top/
